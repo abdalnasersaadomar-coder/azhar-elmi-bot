@@ -1,0 +1,7 @@
+node_modules/
+auth/
+*.log
+groups.json
+scores.json
+custom_questions.json
+.env
